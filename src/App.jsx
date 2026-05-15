@@ -2,7 +2,7 @@ import { useState } from "react"
 import { miColeccion } from "./miColeccion"
 export default function App() {
   
-  const textoEjemplo = `ESCRIBIR ACÁ EL TEXTO QUE TE PASARON POR WHATSAPP`
+  const textoEjemplo = ``
 
 const [texto, setTexto] = useState(textoEjemplo)
 function compararColecciones(miColeccion, otraColeccion) {
